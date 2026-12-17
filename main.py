@@ -25,6 +25,7 @@ ENTRY = (
 
 
 # Revision: three slots only, example keeps its number.
+# Second pass: under 40 words verified, question mark kept.
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
